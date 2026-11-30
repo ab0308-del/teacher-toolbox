@@ -87,3 +87,11 @@ kbd{background:var(--panel);border:1px solid var(--line);border-radius:.3rem;pad
 .full-figure{margin:0;display:flex;justify-content:center;align-items:center;height:100%}
 .full-figure img{max-width:100%;max-height:calc(100vh - 9rem);object-fit:contain;border-radius:.6rem}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* 章節底圖：由 slides.js 依 data-bg 換到整個投影區 */
+#deck.has-bg{background:linear-gradient(90deg,#160f1df5 0%,#160f1de0 42%,#160f1d8c 100%),var(--slide-bg) center/cover no-repeat}
+#deck.has-bg[data-bg-style="hero"]{background:linear-gradient(90deg,#160f1df2 0%,#160f1dc7 38%,#160f1d26 72%,#160f1d00 100%),var(--slide-bg) right center/cover no-repeat}
+#deck.has-bg[data-bg-style="strong"]{background:linear-gradient(90deg,#160f1df7 0%,#160f1deb 60%,#160f1dc2 100%),var(--slide-bg) center/cover no-repeat}
+@media(max-width:720px){#deck.has-bg,#deck.has-bg[data-bg-style]{background:linear-gradient(#160f1deb,#160f1deb),var(--slide-bg) center/cover no-repeat}}
+@media print{#deck.has-bg{background:none}}
+#deck.has-bg .op .prompt,#deck.has-bg blockquote{background:#1d1426d9}
+.op h2{font-size:clamp(1.9rem,3.6vw,3.6rem)}

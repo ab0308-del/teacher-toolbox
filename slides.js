@@ -34,6 +34,11 @@ function renderSlide() {
   previous.disabled = current === 0;
   next.disabled = current === slides.length - 1;
   counter.textContent = (current + 1) + ' / ' + slides.length;
+  const deck = document.querySelector('#deck');
+  const bg = slides[current].dataset.bg;
+  deck.classList.toggle('has-bg', Boolean(bg));
+  deck.dataset.bgStyle = slides[current].dataset.bgStyle || '';
+  if (bg) deck.style.setProperty('--slide-bg', 'url("' + bg + '")');
   window.scrollTo(0, 0);
 }
 
