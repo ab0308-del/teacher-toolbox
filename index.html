@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 代理人還能這樣用？！解鎖老師的百寶箱情境</title>
+<link rel="stylesheet" href="style.css">
+<script src="slides.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a href="#cover" class="brand"><span aria-hidden="true">✦</span> 老師的百寶箱</a>
+  <div class="tools">
+    <button id="toc-button" type="button" aria-controls="toc" aria-expanded="false">目錄</button>
+    <button id="full" type="button">全螢幕</button>
+  </div>
+</header>
+<nav id="toc" aria-label="簡報目錄" hidden><ol></ol></nav>
+<main id="deck">
+<section class="slide cover" id="cover" data-group="開場">
+  <div><h1>AI 代理人還能<br>這樣用？！</h1><p class="subtitle">解鎖老師的百寶箱情境</p><p class="meta">許凱琳老師</p></div>
+</section>
+<section class="slide split" id="intro" data-group="開場">
+  <div>
+    <p class="tag">自我介紹</p>
+    <h2>許凱琳老師</h2>
+    <p class="lead">新北市大豐國小自然教師</p>
+    <ul>
+      <li>115 年新北市特殊優良教師、112 年新北市 Super 師獎</li>
+      <li>iPad 種子教師、Apple Learning Coach</li>
+      <li>教育部生成式 AI 與數位教學工作坊講師</li>
+    </ul>
+  </div>
+  <figure><img src="assets/teacher-photo.jpg" alt="許凱琳老師"></figure>
+</section>
+<section class="slide" id="route" data-group="開場">
+  <h2>今天要做的事</h2>
+  <ol class="route">
+    <li><b aria-hidden="true">01</b><a href="#points">下載應用程式與領點數</a></li>
+    <li><b aria-hidden="true">02</b><a href="#environment">環境建置</a></li>
+    <li><b aria-hidden="true">03</b><a href="#hands-on">六個操作與案例</a></li>
+    <li><b aria-hidden="true">04</b><a href="#closing">結語</a></li>
+    <li><b aria-hidden="true">05</b><a href="#qa">Q&amp;A</a></li>
+  </ol>
+</section>
+<section class="slide" id="points" data-group="開場">
+    <p class="tag">一起做</p><h2>下載應用程式與領點數</h2>
+    <ol><li>從官方頁面下載 Windows 版 ChatGPT。已安裝的老師可直接開啟。</li><li>點下方「領取本場點數」按鈕，依畫面開戶或登入。</li><li>安裝需要幾分鐘，先讓它跑。我們邊等邊看案例，實作前再一起設定。</li></ol>
+    <div class="links"><a class="action" href="https://chatgpt.com/zh-Hant/download/" target="_blank" rel="noopener">下載 ChatGPT Windows 版 ↗</a> <a class="action" href="https://ai.nmking.io/lzrtd" target="_blank" rel="noopener">領取本場點數 ↗</a> <a class="action" href="https://drive.google.com/drive/folders/1SEGavCUrvmgfIfdxEUhSKtzCjGiE7awn?usp=sharing" target="_blank" rel="noopener">研習素材下載 ↗</a></div>
+</section>
+<section class="slide" id="environment" data-group="環境建置">
+  <p class="tag">環境建置</p><h2>登入，開一個練習工作區</h2>
+  <ol>
+    <li>開啟剛下載的桌面版，或從講師指定的點數池介面繼續。</li>
+    <li>新建「AI 研習練習」資料夾，放一頁教材副本或測試資料。</li>
+    <li>需要 Agent 讀寫檔案時，只選這個資料夾。先用一個小任務確認能不能讀取與輸出。</li>
+  </ol>
+  <div class="links"><a class="action" href="https://ab0308-del.github.io/codex-course/part1/" target="_blank" rel="noopener">Part 1 完整環境設定 ↗</a></div>
+</section>
+<section class="slide" id="environment-modes" data-group="環境建置">
+  <p class="tag">環境建置</p><h2>Chat、Work、Codex 怎麼選？</h2>
+  <div class="triptych">
+    <article><b>CHAT</b><h3>先討論</h3><p>一起想教學點子、改寫一段說明。</p></article>
+    <article><b>WORK</b><h3>交辦成果</h3><p>找資料、整理文件，做出表格或簡報。</p></article>
+    <article><b>CODEX</b><h3>做專案</h3><p>修改網站、寫程式，或處理工作區裡的檔案。</p></article>
+  </div>
+  <p class="meta">依手上的任務選入口；可用功能以當下帳號和介面為準。</p>
+</section>
+<section class="slide" id="environment-roles" data-group="環境建置">
+  <h2 class="sr-only">Chat、Work、Codex 怎麼分工？</h2>
+  <figure class="full-figure"><img src="assets/chat-work-codex.webp" alt="Chat、Work、Codex 怎麼分工：Chat 討論、Work 交付成果、Codex 進入專案施工；AI 可以負責執行，但方向、判斷、驗證和最後結果由人負責"></figure>
+</section>
+<section class="slide case" id="environment-usage" data-group="環境建置">
+  <p class="tag">環境建置</p><h2>先看模型，再看剩餘用量</h2>
+  <div class="case-body split">
+    <div><ol><li>打開模型選單，確認現在選的是哪個模型、帳號有哪些選擇。</li><li>找到用量畫面，看是否還有額度、何時重置。點數池的點數請回本場入口確認。</li></ol></div>
+    <div class="case-gallery"><figure><a href="assets/environment/model-picker.png" target="_blank" rel="noopener" aria-label="放大：模型選單"><img src="assets/environment/model-picker.png" alt="ChatGPT 模型選單"></a><figcaption>模型選單</figcaption></figure><figure><a href="assets/environment/usage-remaining.png" target="_blank" rel="noopener" aria-label="放大：剩餘用量"><img src="assets/environment/usage-remaining.png" alt="顯示剩餘用量與重置時間的畫面"></a><figcaption>剩餘用量</figcaption></figure></div>
+  </div>
+</section>
+<section class="slide case" id="environment-permissions" data-group="環境建置">
+  <p class="tag">環境建置</p><h2>先把權限限制在練習資料夾</h2>
+  <div class="case-body split">
+    <div><ol><li><strong>依請求／工作區內：</strong>從預設權限開始；超出工作區時再核對請求。</li><li><strong>自動審查：</strong>仍要看清楚 Agent 要做的事。初學先不開「完整存取」。</li><li>需要查資料或下載時，再開放網路存取。</li><li><strong>個資：</strong>學生姓名、成績、照片不要放進練習資料夾。</li></ol></div>
+    <div class="case-gallery"><figure><a href="assets/environment/permission-levels.png" target="_blank" rel="noopener" aria-label="放大：權限選單"><img src="assets/environment/permission-levels.png" alt="依請求、自動審查與完整存取的權限選單"></a><figcaption>權限選單</figcaption></figure><figure><a href="assets/environment/configuration.png" target="_blank" rel="noopener" aria-label="放大：組態設定"><img src="assets/environment/configuration.png" alt="工作區寫入、核准方式與網路存取的組態畫面"></a><figcaption>組態設定</figcaption></figure></div>
+  </div>
+</section>
+<section class="slide case" id="environment-personalization" data-group="環境建置">
+  <p class="tag">環境建置</p><h2>讓 Agent 用你習慣的方式回答</h2>
+  <div class="case-body split">
+    <div><p>打開「設定 → 個人化」，語氣可選「務實」，再寫下常用的回覆偏好。</p><blockquote>請用繁體中文，先說結論，再列操作步驟。不確定的地方請直接標出。</blockquote></div>
+    <figure><a href="assets/environment/personalization-settings.png" target="_blank" rel="noopener" aria-label="放大：個人化設定"><img src="assets/environment/personalization-settings.png" alt="務實語氣與自訂指令設定畫面"></a><figcaption>個人化設定</figcaption></figure>
+  </div>
+</section>
+<section class="slide case" id="environment-computer-use" data-group="環境建置">
+  <p class="tag">環境建置</p><h2>Computer Use：讓 Agent 操作畫面</h2>
+  <div class="case-body split">
+    <div><ol><li>打開「設定 → 整合及程式設計」，找到瀏覽器與 Computer Use。</li><li>只開啟這次需要的應用程式。</li><li>登入、付款、寄送、發布、刪除或傳送資料前，仍由老師確認。</li></ol><p class="meta">操作五會用內建瀏覽器到 Kahoot 建立測驗。</p></div>
+    <div class="case-gallery"><figure><a href="assets/environment/integrations-programming.png" target="_blank" rel="noopener" aria-label="放大：整合及程式設計"><img src="assets/environment/integrations-programming.png" alt="ChatGPT 設定中的整合及程式設計選項"></a><figcaption>整合及程式設計設定</figcaption></figure><figure><a href="assets/environment/computer-use.png" target="_blank" rel="noopener" aria-label="放大：Computer Use"><img src="assets/environment/computer-use.png" alt="Computer Use 應用程式授權畫面"></a><figcaption>只開啟需要的應用程式</figcaption></figure></div>
+  </div>
+</section>
+<section class="slide case" id="environment-plugins" data-group="環境建置">
+  <p class="tag">環境建置</p><h2>外掛程式：接上常用的服務</h2>
+  <div class="case-body split">
+    <div><ol><li>在「整合及程式設計」找到外掛程式。</li><li>只連這次要用的服務，例如 Kahoot，確認帳號後依提示授權。</li><li>送出、發布或刪除前，停下來由老師確認。</li></ol><p class="meta">訂閱 ChatGPT 時可用 Kahoot 外掛；今天操作五改用內建瀏覽器示範。</p></div>
+    <div class="case-gallery"><figure><a href="assets/plugins-list-1-20261108.png" target="_blank" rel="noopener" aria-label="放大：外掛程式列表"><img src="assets/plugins-list-1-20261108.png" alt="外掛程式列表截圖"></a><figcaption>外掛程式列表</figcaption></figure><figure><a href="assets/kahoot-plugin-20261108.webp" target="_blank" rel="noopener" aria-label="放大：Kahoot 外掛"><img src="assets/kahoot-plugin-20261108.webp" alt="Kahoot 外掛範例"></a><figcaption>Kahoot 外掛範例</figcaption></figure></div>
+  </div>
+</section>
+<section class="slide" id="hands-on" data-group="六個操作與案例">
+  <p class="tag">六個操作與案例</p><h2>六個操作，邊跑邊看案例</h2>
+  <p>每個操作按下去，Agent 要跑一段時間。等它的時候，我們看相關案例。</p>
+  <div class="six">
+    <article><b>操作一</b><h3>爬文</h3><p>iPhone 18 Pro、指導科展</p></article>
+    <article><b>操作二</b><h3>生圖</h3><p>繪本式簡報</p></article>
+    <article><b>操作三</b><h3>檔案連結</h3><p>考題、逐字稿填 Word、教材</p></article>
+    <article><b>操作四</b><h3>閱讀照片</h3><p>台東旅行、密室逃脫</p></article>
+    <article><b>操作五</b><h3>外掛＋Computer Use</h3><p>Kahoot、Canva、學習吧測驗</p></article>
+    <article><b>操作六</b><h3>Codex 做網頁</h3><p>LINE、訂飲料、360° 用電安全</p></article>
+  </div>
+  <div class="links"><a class="action" href="https://docs.google.com/document/d/1WKxu6jgrlUlLFn0n1MT44YOYePHmLnGmMZTUZGilcnk/edit?usp=sharing" target="_blank" rel="noopener">研習筆記（可複製提示詞）↗</a> <a class="action" href="https://drive.google.com/drive/folders/1SEGavCUrvmgfIfdxEUhSKtzCjGiE7awn?usp=sharing" target="_blank" rel="noopener">練習素材下載 ↗</a></div>
+</section>
+<section class="slide op" id="op1" data-group="六個操作與案例">
+  <p class="tag">操作一</p><h2>爬文｜搜尋資源，規劃 SEL 課程</h2>
+  <p>選好練習資料夾。貼上後先看課程大綱，確認後才準備第一週。</p>
+  <blockquote class="prompt" id="op1-prompt">我要製作【SEL】課程，請建立一個叫做【SEL】的資料夾，這次搜尋到的資料和製作的檔案，都放在這個資料夾裡。
+1. 我要設計【4】堂課，分成【4】次上課，每堂【40 分鐘】，對象是【國小四年級學生】，主題是【SEL】。幫我搜尋網路上可用的教學資源，整理資源介紹、來源和網址，存成 Word 格式，檔名為「網路資源」。再幫我草擬課程大綱，內容要有每堂課的主題、學習目標和活動安排，存成 Word 格式，檔名為「【SEL】課程大綱」。
+2. 請以臺灣國小的教學情境來規劃，也幫我想想還需要哪些教學資料，先提出建議，跟我討論。做到這裡先停下來，等我確認課程大綱。
+3. 等我確認後，再準備第一週上課會用到的教案、學習單和材料清單，用 Word 格式存入「第一週」資料夾。PPT 先不要做，我們再另外討論。</blockquote>
+  <button class="action" type="button" data-copy="op1-prompt">複製提示詞</button><span class="copy-status" role="status"></span>
+  <p class="meta">✅ 完成後看看：打開 Word，看看活動是否適合四年級、時間安排是否可行，並點開資源網址核對。</p>
+</section>
+<section class="slide case" id="iphone" data-group="六個操作與案例">
+  <p class="tag">操作一 · 生活案例</p><h2>用 iPhone 18 Pro 學拍照</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>我想要學 iPhone 18 Pro 的攝影，拍照和影片都要。請幫我找學習資訊，做成網頁型簡報，每張投影片都要有解說和操作方式。</blockquote>
+      <p class="meta">原始對話重點</p>
+    </div>
+    <figure><img src="assets/6f3ca8727f.webp" alt="許凱琳老師請 Agent 找 iPhone 18 Pro 拍照與錄影資料的原始對話"><figcaption>Padlet｜原始對話</figcaption></figure>
+  </div>
+  <div class="links"><a class="action" href="https://iphone18-camera-fieldnotes.kellyhsu.chatgpt.site/" target="_blank" rel="noopener">開啟拍照網頁成果 ↗</a></div>
+</section>
+<section class="slide case" id="science-fair" data-group="六個操作與案例">
+  <p class="tag">操作一 · 學習案例</p><h2>指導科展</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>學生想做植物與聲音的探究。請找相關研究和歷屆相似的科展作品，存進參考資料夾，再幫我規劃約 10 節課，列出可用的植物和設備。</blockquote>
+      <p class="meta">先找資料，再和學生討論可操作的實驗。案例多來自國小，換成其他學段的單元，說法一樣。</p>
+    </div>
+    <figure><img src="assets/school-science-fair.png" alt="Padlet 上的指導科展原始對話截圖"><figcaption>Padlet｜原始對話</figcaption></figure>
+  </div>
+  <div class="links">
+    <a class="action" href="https://twsf.ntsec.gov.tw/Article.aspx?a=41&amp;lang=1" target="_blank" rel="noopener">科展歷屆優勝作品 ↗</a>
+    <a class="action" href="https://opinion.cw.com.tw/blog/profile/390/article/17180" target="_blank" rel="noopener">閱讀靈感文章 ↗</a>
+  </div>
+</section>
+<section class="slide op" id="op2" data-group="六個操作與案例">
+  <p class="tag">操作二</p><h2>生圖｜延續操作一，製作繪本式簡報</h2>
+  <p>等第一週課程確認後，在同一個對話接著貼。沒有子代理功能時，請 AI 說明可用的分工方式。</p>
+  <blockquote class="prompt" id="op2-prompt">現在我們來把【第一週的 SEL 課程】做成【12】頁的繪本式簡報，給【國小四年級學生】上課使用。
+每一頁都用全版繪本插圖來設計，使用 imagegen 工具生圖，整份簡報的人物和畫風要一致。圖片裡不要放文字，文字另外放在投影片上，讓我之後可以編輯。
+請建立三個 subagent（子代理）分工，每個負責 4 頁。開始前先統一故事內容、角色造型和畫風，再分工製作。
+最後合併成一份 PPT，存入前面的【SEL】資料夾，檔名為「【SEL第一週繪本簡報】」。</blockquote>
+  <button class="action" type="button" data-copy="op2-prompt">複製提示詞</button><span class="copy-status" role="status"></span>
+  <p class="meta">✅ 完成後看看：確認共 12 頁、角色與故事連貫；點選投影片上的文字，測試能否直接修改。</p>
+</section>
+<section class="slide case" id="picture-book" data-group="六個操作與案例">
+  <p class="tag">操作二 · 教學案例</p><h2>製作繪本式簡報</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>請把四年級 SEL 的故事做成 12 頁繪本式投影片，用生圖工具做插圖，最後存成 PowerPoint，文字要可以編輯。</blockquote>
+      <p class="meta">《衝突裡的情緒小偵探》</p>
+    </div>
+    <div class="case-gallery">
+      <figure><a href="assets/picture-book-result.webp" target="_blank" rel="noopener" aria-label="放大：繪本簡報成果"><img src="assets/picture-book-result.webp" alt="完成的 12 頁繪本式投影片《衝突裡的情緒小偵探》"></a><figcaption>成果：12 頁可編輯 PowerPoint</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="slide op" id="op3" data-group="六個操作與案例">
+  <p class="tag">操作三</p><h2>不同檔案的連結｜Excel＋Word 批次製作名牌</h2>
+  <p>把練習素材裡的名單 Excel 和名牌範本 Word 放進練習資料夾。</p>
+  <blockquote class="prompt" id="op3-prompt">請讀取資料夾中的「學員名牌名單_虛擬資料」Excel 和「學員名牌範本」Word，依照名單製作學員名牌，保留範本原本的版面、配色與「快樂國中」字樣。製作出名牌的 Word 和 PDF。</blockquote>
+  <button class="action" type="button" data-copy="op3-prompt">複製提示詞</button><span class="copy-status" role="status"></span>
+  <p class="meta">✅ 完成後看看：抽查幾張名牌的姓名和名單是否一致，版面、配色有沒有跑掉，Word 和 PDF 都打得開。</p>
+</section>
+<section class="slide case" id="exam-writing" data-group="六個操作與案例">
+  <p class="tag">操作三 · 學校工作案例</p><h2>出期中、期末考題</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>請看往年考卷、教學指引和雙向細目表，依這次的單元目標出題。交付學生試題卷、教師解答卷和雙向細目表，方便我逐題核對。</blockquote>
+      <p class="meta">畫面是四上自然期中考命題。期末換成對應的單元範圍與細目表。</p>
+    </div>
+    <div class="case-gallery">
+      <figure><a href="assets/exam-result.webp" target="_blank" rel="noopener" aria-label="放大：命題成果"><img src="assets/exam-result.webp" alt="Agent 回報試題卷、解答卷與雙向細目分析表三份 Word 檔已放進 output 資料夾"></a><figcaption>成果：試題卷、解答卷、細目表</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="slide case" id="meeting-notes" data-group="六個操作與案例">
+  <p class="tag">操作三 · 學校工作案例</p><h2>從逐字稿到 Word 表單</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>資料夾裡有一份逐字稿《空白時期》。請先消化內容，再填進 Word 檔「Day 1：AI 教育年會 MVP 問題定義單」。</blockquote>
+      <p class="meta">換成會議記錄也一樣：給逐字稿和 Word 範本，請它整理重點、決議和待辦，沒聽清楚的地方標記出來。錄音前先取得與會者同意。</p>
+    </div>
+    <figure><img src="assets/school-meeting-notes.png" alt="Padlet 上讀取逐字稿並填入 Word 問題定義單的原始對話截圖"><figcaption>Padlet｜原始對話</figcaption></figure>
+  </div>
+</section>
+<section class="slide case" id="lesson-materials" data-group="六個操作與案例">
+  <p class="tag">操作三 · 學校工作案例</p><h2>製作教材</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>我提供四個單元的教學指引。請幫我做重點複習網頁、互動遊戲、預習卷和複習卷，再另外整理一份教具與教材清單。</blockquote>
+      <p class="meta">先用一個單元看格式和難度，再套到其他單元。</p>
+    </div>
+    <figure><img src="assets/school-lesson-materials.png" alt="Padlet 上的製作教材原始對話截圖"><figcaption>Padlet｜原始對話</figcaption></figure>
+  </div>
+  <div class="links">
+    <a class="action" href="https://padlet.com/ab0308/padlet-vcokbcjxrmylt74h" target="_blank" rel="noopener">開啟自然科學習複習牆 ↗</a>
+  </div>
+</section>
+<section class="slide op" id="op4" data-group="六個操作與案例">
+  <p class="tag">操作四</p><h2>閱讀照片｜整理旅遊照片</h2>
+  <p>選取素材裡的「旅遊照片整理」資料夾，先看盤點與分類建議，再決定是否執行。</p>
+  <blockquote class="prompt" id="op4-prompt">請幫我整理「【旅遊照片整理】」資料夾裡的照片。
+1. 先盤點照片，告訴我打算怎麼分類，以及有哪些需要注意的地方。先不要更動檔案，等我確認後再整理。
+2. 分類時，請參考照片的拍攝時間、GPS 位置、檔名和畫面內容。沒有拍攝資訊或無法確定地點的，不要自行猜測。
+3. 我確認後，只用「複製」的方式，把照片放進新的「【旅遊照片分類】」資料夾，保留所有原始檔案。
+4. 新資料夾內分成：01_交通、02_海邊、03_景點、04_美食、05_人物、06_夕陽、07_住宿、08_夜景、09_精選封面、10_需要確認。每張照片先選一個最適合的分類，適合當封面的可以另外複製一份到「09_精選封面」。
+5. 模糊、疑似重複、太暗或無法確定分類的照片，放進「10_需要確認」，不要刪除。
+6. 複製後的照片改名為「景點名稱＿日期＿序號＿描述」，保留原本的副檔名。無法確認的地點或日期，請標示「地點待確認」或「日期不明」。
+請先回報盤點結果、整理方式和注意事項，等我確認後再執行複製與改名。</blockquote>
+  <button class="action" type="button" data-copy="op4-prompt">複製提示詞</button><span class="copy-status" role="status"></span>
+  <p class="meta">✅ 完成後看看：查看原始照片仍在；抽查分類、日期、檔名與照片內容，另外核對封面的複製張數。</p>
+</section>
+<section class="slide case" id="film" data-group="六個操作與案例">
+  <p class="tag">操作四 · 生活案例</p><h2>把旅行照片和影片剪成短片</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>我每次丟一些照片和影片，再給一段敘述，你就可以幫我剪出有音樂和旁白的影片嗎？</blockquote>
+      <p class="meta">原始對話｜2026 新加坡母女旅行。右邊是用同樣交辦方式剪出的台東短片。</p>
+    </div>
+    <div class="case-gallery">
+      <figure><img src="assets/singapore-prompt.webp" alt="Padlet 留言中的影片剪輯原始交辦對話"><figcaption>原始交辦對話</figcaption></figure>
+      <figure class="film"><video src="assets/taitung.mp4" poster="assets/taitung.jpg" controls playsinline preload="metadata" aria-label="台東旅行 45 秒短片"></video><figcaption>同樣的做法｜台東 45 秒短片</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="slide case" id="escape-game" data-group="六個操作與案例">
+  <p class="tag">操作四 · 學校工作案例</p><h2>設計密室逃脫遊戲</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>請依十三行博物館二樓展區的資料，設計有歷史情境和闖關任務的密室逃脫。要有挑戰性，並能在電腦和手機上玩。</blockquote>
+      <p class="meta">做法：從十三行博物館的影片截取照片，交給 Agent 閱讀後設計關卡。《時空偵探：淡水河的失落密碼》</p>
+    </div>
+    <figure><img src="assets/school-escape-game.png" alt="Padlet 上的設計密室逃脫遊戲原始對話截圖"><figcaption>Padlet｜原始對話</figcaption></figure>
+  </div>
+  <div class="links">
+    <a class="action" href="https://ab0308-del.github.io/shihsanhang-escape/" target="_blank" rel="noopener">試玩密室逃脫 ↗</a>
+  </div>
+</section>
+<section class="slide op" id="op5" data-group="六個操作與案例">
+  <p class="tag">操作五</p><h2>外掛＋Computer Use｜出題並建立 Kahoot</h2>
+  <p>訂閱 ChatGPT 時可用 Kahoot 外掛；今天改用內建瀏覽器操作 Kahoot 網站。先登入自己的 Kahoot 帳號。</p>
+  <p class="step-label">提示詞 1｜先出題稿</p>
+  <blockquote class="prompt" id="op5-prompt-1">根據我提供的教材「【複習考卷_地表的靜與.pdf】」，設計【15】題四選一小測驗。每題只設一個正解，附一句解析，並標出教材依據。至少一題用生活情境考理解。先列出題稿，等我確認後再建立 Kahoot。</blockquote>
+  <button class="action" type="button" data-copy="op5-prompt-1">複製提示詞 1</button><span class="copy-status" role="status"></span>
+  <p class="step-label">提示詞 2｜確認題稿後</p>
+  <blockquote class="prompt" id="op5-prompt-2">題稿我確認了。請用內建瀏覽器打開 Kahoot，把這些題目建立成一份測驗，保留題目、選項和正解。完成後停在預覽畫面，告訴我共有幾題。不要開始遊戲、不要分享給別人。</blockquote>
+  <button class="action" type="button" data-copy="op5-prompt-2">複製提示詞 2</button><span class="copy-status" role="status"></span>
+  <p class="meta">✅ 完成後看看：題目對到學習目標嗎？正解只有一個嗎？錯誤選項反映學生迷思嗎？再打開 Kahoot 預覽核對題數。</p>
+</section>
+<section class="slide case" id="canva" data-group="六個操作與案例">
+  <p class="tag">操作五 · 外掛程式案例</p><h2>接上 Canva 外掛，直接做出簡報小樣</h2>
+  <div class="case-body split">
+    <div>
+      <p>新住民記者班要上「用 AI 做作品，分享我的故事」。我請 Agent 透過 Canva 外掛，做出 3 張可編輯的 Canva 小樣：封面、Gemini Canvas 電腦操作、選題任務。</p>
+      <p>它沿用原稿的暖白底、細色邊和右側插畫，也在 Canva 裡檢查了注音與版面。</p>
+      <p class="meta">做完按「Edit in Canva」，就能在自己的 Canva 繼續修改。</p>
+    </div>
+    <figure><a href="assets/canva-plugin.webp" target="_blank" rel="noopener" aria-label="放大：Canva 外掛成果"><img src="assets/canva-plugin.webp" alt="Agent 用 Canva 外掛做出新住民記者班 3 張可編輯小樣，下方有 Edit in Canva 按鈕"></a><figcaption>Canva 外掛做出的小樣</figcaption></figure>
+  </div>
+</section>
+<section class="slide case" id="learnbar" data-group="六個操作與案例">
+  <p class="tag">操作五 · Computer Use 案例</p><h2>讓 Agent 在學習吧幫我出測驗</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>【複習考卷_地表的靜與.pdf】我想要在學習吧裡面，把這一個 PDF 檔做成一個測驗，幫我製作。</blockquote>
+      <p>Agent 用 Computer Use 打開學習吧，一題一題建立測驗。「太猛了……拿杯咖啡看他做。」</p>
+      <p class="meta">需要登入時由老師自己操作；建立完先預覽，確認題數和答案後再發給學生。</p>
+    </div>
+    <figure><a href="assets/learnbar-prompt.webp" target="_blank" rel="noopener" aria-label="放大：學習吧出題交辦"><img src="assets/learnbar-prompt.webp" alt="附上複習考卷 PDF，請 Agent 在學習吧做成測驗的交辦對話與學習吧畫面"></a><figcaption>交辦對話與學習吧畫面</figcaption></figure>
+  </div>
+  <div class="links"><a class="action" href="https://padlet-uploads-usc1.storage.googleapis.com/1309439651/a2662e640da984f21c83a45732f4f15b/_____2026_10_22___6_39_52.mov" target="_blank" rel="noopener">觀看學習吧出題錄影 ↗</a></div>
+</section>
+<section class="slide op" id="op6" data-group="六個操作與案例">
+  <p class="tag">操作六</p><h2>Codex 做網頁｜成語填空小遊戲</h2>
+  <p>切換到 Codex，選好練習資料夾後貼上。</p>
+  <blockquote class="prompt" id="op6-prompt">在這個資料夾製作一個適合【國小四年級學生】玩的成語填空網頁遊戲。
+1. 開始時有啟動畫面，顯示遊戲說明和「開始遊戲」按鈕。
+2. 準備適合這個年級的四字成語題庫，每次隨機抽【10】題，同一回合不要重複。每題隨機隱藏一個字，讓學生從【4】個不同的候選字中選出正確答案，確保只有一個正確選項。
+3. 每題限時【15】秒，用一條會逐漸減少的「時間血條」顯示；另外用不同顏色的「答題進度條」，顯示目前完成幾題，兩者要標示清楚。
+4. 答對時顯示慶祝動畫，再自動進入下一題；答錯或時間到時，顯示正確答案，停留【2】秒後自動進入下一題。選完答案後，不要讓學生重複作答。
+5. 每題答對得【10】分，答錯或時間到得 0 分，滿分【100】分。結束時顯示分數、答對題數，以及「再玩一次」按鈕。
+6. 畫面使用繁體中文，字要清楚，按鈕要方便點選，電腦和手機都能玩。
+先用簡單的話告訴我，你打算怎麼設計畫面和遊戲流程，等我確認後再開始製作。
+完成後，請實際開啟，測試答對、答錯、時間到和重新開始是否正常，告訴我測試結果，以及怎麼開啟試玩。先在本機試玩，發布上網我們再另外討論。</blockquote>
+  <button class="action" type="button" data-copy="op6-prompt">複製提示詞</button><span class="copy-status" role="status"></span>
+  <p class="meta">✅ 完成後看看：自己試答對、答錯、逾時及重新開始，核對分數與兩條進度顯示。想分享出去，再請 Agent 部署到 Netlify（見 Q&amp;A）。</p>
+</section>
+<section class="slide case" id="line" data-group="六個操作與案例">
+  <p class="tag">操作六 · 生活案例</p><h2>LINE 助手串接 GAS 與 Gemini</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>我在網路上看到這個，想試試看，所以我也想建立我的 LINE 小幫手。</blockquote>
+      <p>把想要的用途一起交代給它，例如語音記事、提到日期就排進 Google 日曆、隨手記待辦。</p>
+    </div>
+    <figure><img src="assets/07ea3945e8.webp" alt="許凱琳老師請 Agent 建立 LINE 小幫手的原始對話"><figcaption>Padlet｜原始對話</figcaption></figure>
+  </div>
+  <div class="links">
+    <a class="action" href="https://padlet.com/ab0308/google-apps-script-gemini-line-line-s024nuxlxo8qgnul85vj" target="_blank" rel="noopener">開啟 LINE 小幫手導覽 ↗</a>
+  </div>
+</section>
+<section class="slide case" id="drinks" data-group="六個操作與案例">
+  <p class="tag">操作六 · 生活案例</p><h2>把飲料單做成訂購頁</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>請把飲料單整理成表格，欄位有類別、飲料名和單價。用 Google 表單收訂單，送出後寫回試算表，最後再做一個飲料訂購網頁。</blockquote>
+      <p class="meta">原始對話重點</p>
+    </div>
+    <figure><img src="assets/drinks-prompt.webp" alt="許凱琳老師請 Agent 把飲料單做成表單、試算表與訂購網頁的原始對話"><figcaption>Padlet｜原始對話</figcaption></figure>
+  </div>
+  <div class="links">
+    <a class="action" href="https://script.google.com/a/macros/apps.ntpc.edu.tw/s/AKfycbwLGN8psfXhtZCClXYkCBGsUKwTCB8-i6Qhy3vvtk9_G0qNWRPJVc9jbJ3b9kRUEgUV0Q/exec" target="_blank" rel="noopener">訂飲料網頁 ↗</a>
+    <a class="action" href="https://docs.google.com/forms/d/e/1FAIpQLSc3tEmZrsc25JPd2B_ZaHXn3FaMOyUYWxSnVisTw3D8tqM5Jg/viewform" target="_blank" rel="noopener">Google 表單 ↗</a>
+    <a class="action" href="https://docs.google.com/spreadsheets/d/1uZq72rRp8P4N4d9WI-eQJRrnllb3Kz_biGFNa2BFspU/edit?gid=728121766#gid=728121766" target="_blank" rel="noopener">Google 試算表 ↗</a>
+  </div>
+</section>
+<section class="slide case" id="safety" data-group="六個操作與案例">
+  <p class="tag">操作六 · 學校案例</p><h2>360° 用電安全 × 九宮格 Bingo</h2>
+  <div class="case-body split">
+    <div>
+      <h3>我怎麼跟 Agent 說</h3>
+      <blockquote>請做四年級「用電安全」360° 居家探索：客廳、廚房、臥室藏 9 個不安全用電行為，學生兩人一組用 iPad 找，截圖放進 Keynote 九宮格玩 Bingo。先確認可行的做法，再交付成品。</blockquote>
+      <p class="meta">安全知識要正確，圖中問題要清楚可辨。</p>
+    </div>
+    <div class="case-gallery">
+      <figure><a href="assets/safety-prompt.png" target="_blank" rel="noopener" aria-label="放大：原始交辦"><img src="assets/safety-prompt.png" alt="請 Agent 製作 360° 用電安全與 Keynote 九宮格 Bingo 教材的原始交辦內容"></a><figcaption>原始交辦</figcaption></figure>
+      <figure><a href="assets/safety-demo.html" target="_blank" rel="noopener" aria-label="開啟 360° 教材"><img src="assets/safety-360.jpg" alt="用電安全互動教材的環景"></a><figcaption>成果：360° 環景教材</figcaption></figure>
+    </div>
+  </div>
+  <div class="links"><a class="action" href="assets/safety-demo.html" target="_blank" rel="noopener">開啟 360° 教材 ↗</a> <a class="action" href="assets/360-generator.html" download="360環景教材生成器.html">下載 360 環景教材生成器</a></div>
+  <p class="meta">生成器要填自己的 OpenAI API Key（依用量付費）；共用電腦不要勾「記住」。</p>
+</section>
+<section class="slide" id="closing" data-group="結語">
+  <p class="tag">結語</p><h2>與 AI Agent 一起工作</h2>
+  <ol><li><strong>先盤點</strong>　讓 Agent 讀資料，說清楚現況。</li><li><strong>再計畫</strong>　交代背景、目標、資料、限制、交付格式和驗收標準。</li><li><strong>小範圍試做</strong>　先處理一小部分，重要檔案用副本。</li><li><strong>實際驗收</strong>　自己打開成果、抽查內容。發布、覆寫與刪除由老師決定。</li><li><strong>守住個資</strong>　學生姓名、成績、照片不交給 Agent；錄音先取得同意。</li></ol>
+  <div class="links"><a class="action" href="https://ab0308-del.github.io/codex-course/part5/" target="_blank" rel="noopener">Part 5 完整結語 ↗</a></div>
+</section>
+<section class="slide transition" id="next-task" data-group="結語">
+  <p class="tag">結語</p><h2>你下次想交辦哪一件事？</h2>
+  <blockquote>我會提供＿＿＿，請 Agent 先做＿＿＿，最後用＿＿＿驗收。</blockquote><p>先想一想、寫在自己的筆記，再進入 Q&amp;A。把試過有效的流程整理成 Skill，或把進度和下一步寫進 <code>handoff.md</code>。</p>
+  <div class="links"><a class="action" href="https://padlet.com/ab0308/11-11-s025bx7a4j73mz16yspi" target="_blank" rel="noopener">本場 Padlet ↗</a> <a class="action" href="https://drive.google.com/drive/folders/1SEGavCUrvmgfIfdxEUhSKtzCjGiE7awn?usp=sharing" target="_blank" rel="noopener">研習素材下載 ↗</a></div>
+</section>
+<section class="slide transition" id="qa" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A</p><h2>Q&amp;A</h2>
+  <ol class="route"><li><a href="#qa-trouble">卡關了怎麼辦？</a></li><li><a href="#qa-host">網站做好要掛在哪裡？</a></li><li><a href="#qa-backend">網站需要後台怎麼辦？</a></li><li><a href="#qa-local">本機會卡住，或動到我的檔案嗎？</a></li><li><a href="#qa-plans">要訂哪個方案？</a></li><li><a href="#qa-agents">三個 Agent，我會怎麼選？</a></li><li><a href="#sync">換電腦，怎麼接著做？</a></li><li><a href="#work-exercises">回家還能練什麼？</a></li></ol>
+  <div class="links"><a class="action" href="https://padlet.com/ab0308/11-11-s025bx7a4j73mz16yspi" target="_blank" rel="noopener">本場 Padlet ↗</a> <a class="action" href="https://drive.google.com/drive/folders/1SEGavCUrvmgfIfdxEUhSKtzCjGiE7awn?usp=sharing" target="_blank" rel="noopener">研習素材下載 ↗</a></div>
+</section>
+<section class="slide" id="qa-trouble" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 01</p><h2>卡關了怎麼辦？</h2>
+  <ul><li><strong>登不進去、點數沒入帳：</strong>截下錯誤畫面舉手。先和旁邊老師兩人一組，用一台電腦把操作做完。</li><li><strong>找不到外掛或 Computer Use：</strong>可用功能依帳號和介面而定，先看講師畫面示範。</li><li><strong>外掛授權失敗：</strong>確認登入的是要用的 Kahoot 帳號，取消授權後重連一次。還不行就保留題稿。</li><li><strong>用量用完：</strong>到用量畫面看重置時間，或換用較輕的模型。</li></ul>
+  <div class="links"><a class="action" href="#environment-usage">回到模型與用量 →</a></div>
+</section>
+<section class="slide" id="qa-host" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 02</p><h2>網站做好要掛在哪裡？</h2>
+  <ul><li>網頁簡報、作品集或互動教材如果主要由 HTML、CSS、JavaScript 組成，可以部署在 GitHub Pages 或 Netlify。</li><li>GitHub 存放專案，GitHub Pages 負責把它發布成可開啟的網站。部署前先在瀏覽器試跑。</li></ul>
+  <div class="links"><a class="action" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener">GitHub Pages ↗</a> <a class="action" href="https://docs.netlify.com/deploy/create-deploys/" target="_blank" rel="noopener">Netlify ↗</a></div>
+</section>
+<section class="slide" id="qa-backend" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 03</p><h2>網站需要後台怎麼辦？</h2>
+  <ul><li>先確認需要登入、跨裝置保存資料，還是只需要執行一段伺服器端程式。</li><li>像學生提交訂正、老師在另一台電腦看統計，就需要儲存和權限管理。可依需求用 Supabase、Firebase 或 Cloudflare Workers 搭配 D1。</li></ul>
+  <div class="links"><a class="action" href="https://supabase.com/docs" target="_blank" rel="noopener">Supabase ↗</a> <a class="action" href="https://firebase.google.com/docs" target="_blank" rel="noopener">Firebase ↗</a> <a class="action" href="https://developers.cloudflare.com/d1/" target="_blank" rel="noopener">Cloudflare D1 ↗</a></div>
+</section>
+<section class="slide" id="qa-local" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 04</p><h2>本機會卡住，或動到我的檔案嗎？</h2>
+  <ul><li>我的學校電腦是 16 GB。我一次只跑一個重任務，卡住時先看哪個程式占用資源。</li><li>把「保留原檔、修改另存、刪除前先問」寫進專案規則。再用工作區權限限制可寫範圍，重要檔案先備份。</li></ul>
+  <div class="links"><a class="action" href="https://learn.chatgpt.com/docs/permission-modes" target="_blank" rel="noopener">OpenAI 權限說明 ↗</a></div>
+</section>
+<section class="slide" id="qa-plans" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 05</p><h2>要訂哪個方案？</h2>
+  <ul><li>偶爾整理資料、出題或試跑輕量任務，可以先從入門方案開始。</li><li>常做較長的專案、用量常常不夠，再考慮升級。</li><li>方案的功能、用量和價格常常調整，以購買當下的官方頁面為準。</li></ul>
+  <div class="links"><a class="action" href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener">方案與用量 ↗</a></div>
+</section>
+<section class="slide" id="qa-agents" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 06</p><h2>三個 Agent，我會怎麼選？</h2>
+  <ul><li>以我平常備課、做教材、接外掛的工作，我會先用 ChatGPT，其次是 Claude。Antigravity 的介面我目前用得比較不順手。</li><li>越強的模型通常越快用完額度。不同方案、設定和任務，結果都不一樣，建議先用免費或入門方案試試看。</li></ul>
+  <div class="links"><a class="action" href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener">ChatGPT 用量 ↗</a> <a class="action" href="https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code" target="_blank" rel="noopener">Claude 用量 ↗</a> <a class="action" href="https://antigravity.google/docs/plans" target="_blank" rel="noopener">Antigravity 額度 ↗</a></div>
+</section>
+<section class="slide" id="sync" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 07</p><h2>換電腦，怎麼接著做？</h2>
+  <ol><li>把專案放在兩台電腦都能開啟的 OneDrive、Google Drive 等 同步資料夾。需要離線時，將專案設為保留在本機。</li><li>離開前請 Agent 把目前進度、重要檔案和下一步寫進 <code>handoff.md</code>，再等檔案同步完成。</li><li>到另一台電腦打開同一個資料夾。需要時重新登入服務或授權外掛，再把交接檔交給 Agent。</li></ol><blockquote>請先讀這個專案的 handoff.md，告訴我上次做到哪、接下來要做什麼。</blockquote>
+</section>
+<section class="slide" id="work-exercises" data-group="Q&amp;A">
+  <p class="tag">Q&amp;A · 08</p><h2>回家還能練什麼？</h2>
+  <ol><li>找自己的教材，整理成課程規劃。</li><li>用生圖工具，做成自己的教學素材。</li><li>試做一支影片，帶學生回顧。</li><li>練習會議記錄：讓兩個檔案互相連結，整理成記錄。</li><li>想做什麼就去做。只要敢許願，Agent 都會幫你完成。</li></ol>
+</section>
+</main>
+<footer class="bottom">
+  <button id="prev" type="button" aria-label="上一頁">← <span>上一頁</span></button>
+  <output id="count" aria-live="polite"></output>
+  <button id="next" type="button" aria-label="下一頁"><span>下一頁</span> →</button>
+</footer>
+</body>
+</html>
